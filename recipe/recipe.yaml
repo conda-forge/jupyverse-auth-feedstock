@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.0"
+  version: "0.2.1"
 
 package:
   name: jupyverse-auth
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/j/jupyverse-auth/jupyverse_auth-${{ version }}.tar.gz
-    sha256: d24aa6295444d4c86273e782b2ed4c90c0d1b6a8bcde8ebced1752fa169f0061
+    sha256: 41e9bc749feea5c23ed19f512c631322270b90aeb21b9ad480cd615663c87ac9
 
 build:
   noarch: python
